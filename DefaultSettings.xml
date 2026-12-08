@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<Preferences xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Size>225</Size>
+  <FigureScale>100</FigureScale>
+  <FrameScale>95</FrameScale>
+  <Opacity>100</Opacity>
+  <Topmost>true</Topmost>
+  <Fullscreen>true</Fullscreen>
+  <GameKeyboard>true</GameKeyboard>
+  <ClickThrough>false</ClickThrough>
+  <LockPosition>false</LockPosition>
+  <Typing>true</Typing>
+  <ShowKeyLetters>true</ShowKeyLetters>
+  <Skills>true</Skills>
+  <IdleMotion>true</IdleMotion>
+  <ReducedMotion>false</ReducedMotion>
+  <Bubbles>true</Bubbles>
+  <GreetingLines>
+    <string>阿梅里</string>
+  </GreetingLines>
+  <Shortcut>true</Shortcut>
+  <Hidden>false</Hidden>
+  <HasPosition>true</HasPosition>
+  <X>11</X>
+  <Y>1073</Y>
+</Preferences>

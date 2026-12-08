@@ -1,0 +1,85 @@
+安娜桌宠|Ana Desktop Pet|アナ・デスクトップペット|아나 데스크톱 펫
+安娜桌宠 · 设置|Ana Desktop Pet · Settings|アナ · 設定|아나 · 설정
+安娜形象预览|Ana preview|アナのプレビュー|아나 미리 보기
+显示 / 隐藏桌宠|Show / Hide pet|ペットを表示 / 非表示|펫 표시 / 숨기기
+外观|Appearance|外観|외관
+互动|Interactions|アクション|상호작용
+桌面与启动|Desktop & Startup|デスクトップと起動|데스크톱 및 시작
+通用|General|一般|일반
+保存设置|Save settings|設定を保存|설정 저장
+恢复默认值|Restore defaults|初期値に戻す|기본값 복원
+已恢复默认值。点击「保存设置」应用。|Defaults restored. Save to apply.|初期値に戻しました。保存すると適用されます。|기본값을 복원했습니다. 저장하면 적용됩니다.
+日系软萌安娜|Chibi Ana|ちびアナ|치비 아나
+桌宠尺寸|Pet size|ペットのサイズ|펫 크기
+不透明度|Opacity|不透明度|불투명도
+人物大小|Character size|キャラクターのサイズ|캐릭터 크기
+六边形大小|Frame size|フレームのサイズ|프레임 크기
+左侧预览会随设置变化。|The preview reflects your changes.|左のプレビューに変更が反映されます。|왼쪽 미리 보기에 변경 사항이 표시됩니다.
+键盘互动|Typing reactions|タイピング反応|키 입력 반응
+每按一次换一个键位。停手约 1.2 秒后恢复。|Changes pose per press and idles after about 1.2 s.|キーを押すたびにポーズが変わり、約1.2秒で待機します。|한 번 누를 때마다 자세가 바뀌고 약 1.2초 뒤 대기합니다.
+显示字母键|Show letter keys|英字キーを表示|영문 키 표시
+打字时在键盘对应位置上方显示 A–Z。|Display A–Z above the corresponding keys.|対応するキーの上に A–Z を表示します。|해당 키 위에 A–Z를 표시합니다.
+全局技能动画|Global skill animations|グローバルスキル演出|전역 스킬 애니메이션
+Q 给激素，E 丢生物手雷，Shift 发睡眠针。|Q Nano Boost, E Biotic Grenade, Shift Sleep Dart.|Q ナノブースト、E バイオティック・グレネード、Shift スリープ・ダーツ。|Q 나노 강화제, E 생체 수류탄, Shift 수면총.
+试播 Q|Try Q|Q を試す|Q 미리 보기
+试播 E|Try E|E を試す|E 미리 보기
+试播 Shift|Try Shift|Shift を試す|Shift 미리 보기
+点击对话|Click dialogue|クリック時のセリフ|클릭 대사
+单击安娜时显示一句自定义台词。|Show a custom line when you click Ana.|アナをクリックするとカスタムセリフを表示します。|아나를 클릭하면 사용자 지정 대사를 표시합니다.
+恢复默认台词|Reset dialogue|初期セリフに戻す|기본 대사 복원
+点击台词|Dialogue lines|クリック時のセリフ一覧|클릭 대사 목록
+一行一句，按顺序轮换。留空并保存会恢复默认台词。|One line per entry. Leave blank and save to restore defaults.|1 行に 1 つ入力します。空欄で保存すると初期値に戻ります。|한 줄에 대사 하나를 입력합니다. 비워 두고 저장하면 기본값을 복원합니다.
+游戏兼容监听|Game-compatible input|ゲーム互換入力|게임 호환 입력
+《守望先锋》在前台时也使用游戏键盘通道。|Use the game keyboard channel while Overwatch is active.|オーバーウォッチが前面にあるとき、ゲーム用入力を使用します。|오버워치가 활성화되면 게임 키보드 채널을 사용합니다.
+以管理员身份重启桌宠|Restart as administrator|管理者として再起動|관리자 권한으로 다시 시작
+桌宠正以管理员权限运行。|Running as administrator.|管理者として実行中です。|관리자 권한으로 실행 중입니다.
+待机动画|Idle animation|待機アニメーション|대기 애니메이션
+空闲时微微侧头。|Tilt Ana’s head while idle.|待機中にアナが首をかしげます。|대기할 때 아나가 고개를 살짝 기울입니다.
+减少动态效果|Reduce motion|動きを減らす|동작 줄이기
+暂停待机和互动动画。|Pause idle and interaction animations.|待機とアクションのアニメーションを停止します。|대기 및 상호작용 애니메이션을 중지합니다.
+始终置顶|Always on top|常に手前に表示|항상 위
+全屏兼容|Fullscreen compatibility|全画面の互換性|전체 화면 호환
+无边框全屏时恢复置顶，并为 Q、E、Shift 启用备用检测。|Keep the pet above borderless games and enable fallback skill detection.|ボーダーレス全画面で最前面を維持し、スキルキーの予備検出を有効にします。|테두리 없는 전체 화면에서 항상 위를 유지하고 스킬 키 보조 감지를 켭니다.
+点击穿透|Click-through|クリックを透過|클릭 통과
+点按会传给下方窗口。通过托盘图标恢复互动。|Send clicks to windows below. Use the tray to restore interactions.|クリックを背後のウィンドウに渡します。トレイから元に戻せます。|클릭을 아래 창에 전달합니다. 트레이에서 다시 변경할 수 있습니다.
+锁定位置|Lock position|位置を固定|위치 잠금
+全局快捷键|Global shortcut|グローバルショートカット|전역 단축키
+Ctrl + Alt + F10 显示或隐藏桌宠。|Ctrl + Alt + F10 to show or hide the pet.|Ctrl + Alt + F10 で表示を切り替えます。|Ctrl + Alt + F10으로 표시를 전환합니다.
+登录 Windows 后启动|Start when I sign in to Windows|Windows ログイン時に起動|Windows 로그인 시 시작
+移至右下角|Move to bottom right|右下に移動|오른쪽 아래로 이동
+目标屏幕|Target display|対象ディスプレイ|대상 화면
+Ctrl + Alt + F10 当前不可用，仍可通过托盘控制桌宠。|Ctrl + Alt + F10 is unavailable. Use the tray to control the pet.|Ctrl + Alt + F10 は使用できません。トレイから操作できます。|Ctrl + Alt + F10을 사용할 수 없습니다. 트레이에서 조작하세요.
+屏幕 {0} · {1} × {2}{3}|Display {0} · {1} × {2}{3}|ディスプレイ {0} · {1} × {2}{3}|화면 {0} · {1} × {2}{3}
+ · 主屏| · Primary| · メイン| · 기본
+桌宠已隐藏|Pet hidden|ペットは非表示です|펫이 숨겨져 있습니다
+桌宠正在显示|Pet visible|ペットは表示中です|펫이 표시되어 있습니다
+等待接收 Q、E 或 Shift|Waiting for Q, E, or Shift|Q、E、Shift の入力待ち|Q, E 또는 Shift 입력 대기 중
+保存失败，请检查本地配置文件后重试。|Could not save. Check the local settings file and try again.|保存できません。設定ファイルを確認してください。|저장하지 못했습니다. 로컬 설정 파일을 확인하세요.
+保存失败，Windows 拒绝了配置写入。|Windows denied access to the settings file.|Windows が設定ファイルへの書き込みを拒否しました。|Windows가 설정 파일 쓰기를 거부했습니다.
+打开设置|Open settings|設定を開く|설정 열기
+隐藏桌宠|Hide pet|ペットを非表示|펫 숨기기
+显示桌宠|Show pet|ペットを表示|펫 표시
+移回屏幕右下角|Move pet to bottom right|画面右下に戻す|화면 오른쪽 아래로 이동
+退出安娜桌宠|Exit Ana Desktop Pet|アナを終了|아나 펫 종료
+设置未保存|Settings not saved|設定が保存されていません|설정이 저장되지 않았습니다
+请检查当前用户的本地应用数据文件夹。|Check your local app data folder.|ローカルのアプリデータフォルダーを確認してください。|로컬 앱 데이터 폴더를 확인하세요.
+设置已保存|Settings saved|設定を保存しました|설정을 저장했습니다
+设置已保存。Ctrl + Alt + F10 注册失败，仍可从托盘显示或隐藏。|Saved. The shortcut is unavailable. Use the tray to toggle visibility.|保存しました。ショートカットの代わりにトレイから表示を切り替えられます。|저장했습니다. 단축키를 사용할 수 없어 트레이에서 표시를 전환해야 합니다.
+已保存。常规键盘输入不可用，仍会尝试兼容监听。|Saved. The standard keyboard channel is unavailable. Compatibility input may still work.|保存しました。標準入力が利用できないため互換入力を試します。|저장했습니다. 일반 입력을 사용할 수 없어 호환 입력을 시도합니다.
+设置已保存。Windows 未能启用键盘互动。|Saved. Windows could not enable keyboard reactions.|保存しました。Windows がキーボード反応を有効にできませんでした。|저장했습니다. Windows에서 키 입력 반응을 켤 수 없습니다.
+常规输入|Standard input|標準入力|일반 입력
+全屏备用检测|Fullscreen fallback|全画面予備検出|전체 화면 보조 감지
+游戏键盘|Game keyboard|ゲームキーボード|게임 키보드
+最近收到 {0} · {1}|Last received {0} · {1}|最後の入力 {0} · {1}|마지막 입력 {0} · {1}
+界面语言|Interface language|表示言語|인터페이스 언어
+保存设置后切换语言。|Save settings to switch the language.|設定を保存すると言語が変わります。|설정을 저장하면 언어가 바뀝니다.
+检查更新|Check for updates|更新を確認|업데이트 확인
+当前版本 {0}|Current version {0}|現在のバージョン {0}|현재 버전 {0}
+正在检查…|Checking…|確認中…|확인 중…
+当前已是最新版本。|You’re up to date.|現在のバージョンは最新です。|최신 버전입니다.
+发现新版本 {0}|Version {0} is available.|新しいバージョン {0} があります。|새 버전 {0}을 사용할 수 있습니다.
+打开发布页|Open release page|リリースページを開く|릴리스 페이지 열기
+未找到公开仓库或正式版本。|No public repository or stable release was found.|公開リポジトリまたは正式リリースが見つかりません。|공개 저장소 또는 정식 릴리스를 찾을 수 없습니다.
+检查更新失败，请稍后重试。|Could not check for updates. Try again later.|更新を確認できませんでした。後でもう一度お試しください。|업데이트를 확인하지 못했습니다. 나중에 다시 시도하세요.
+发布标签需要使用 v1.0.18 这样的版本号。|Use a version tag such as v1.0.18.|v1.0.18 のようなバージョンタグを使用してください。|v1.0.18 같은 버전 태그를 사용하세요.
+更新服务尚未配置。|Update service is not configured yet.|更新サービスは未設定です。|업데이트 서비스가 아직 설정되지 않았습니다.

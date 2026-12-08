@@ -1,0 +1,6 @@
+*.exe
+*.pdb
+test-*/
+release-*/
+settings.xml
+settings.xml.tmp
